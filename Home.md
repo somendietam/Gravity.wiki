@@ -4,9 +4,9 @@
 El proyecto **Gravity** es una plataforma de e-commerce desarrollada con Django, que permite a los usuarios comprar productos, administrar sus carritos de compras, y realizar pedidos.
 
 ## Integrantes del equipo
-- [Cristian Camilo Cardenas Mogollón](perfil)
-- [Sofía Mendieta Marín](perfil)
-- [Brayan David Zuluaga Giraldo](perfil)
+- [Cristian Camilo Cardenas Mogollón](https://github.com/NyctoC
+- [Sofía Mendieta Marín](https://github.com/somendietam)
+- [Brayan David Zuluaga Giraldo](https://github.com/bdzuluagag)
 
 ## Páginas de la Wiki
 - [Guía de estilo de programación](./Guia-de-estilo-de-programacion)
