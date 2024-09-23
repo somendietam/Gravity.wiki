@@ -10,5 +10,5 @@ El proyecto **Gravity** es una plataforma de e-commerce desarrollada con Django,
 
 ## Páginas de la Wiki
 - [Guía de estilo de programación](./Guía-de-estilo-de-programación)
-- [Reglas de programación](./Reglas-de-programacion)
+- [Reglas de programación](./Reglas-de-programación)
 - [Entregable](./Entregable)
