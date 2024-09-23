@@ -9,6 +9,6 @@ El proyecto **Gravity** es una plataforma de e-commerce desarrollada con Django,
 - [Brayan David Zuluaga Giraldo](https://github.com/bdzuluagag)
 
 ## Páginas de la Wiki
-- [Guía de estilo de programación](./Guia-de-estilo-de-programacion)
+- [Guía de estilo de programación](./Guía-de-estilo-de-programación)
 - [Reglas de programación](./Reglas-de-programacion)
 - [Entregable](./Entregable)
