@@ -19,3 +19,6 @@ El proyecto **Gravity** pretende desarrollar una plataforma de e-commerce para q
 ## 3. Diagrama de clases
 ![Diagrama de clases](https://github.com/somendietam/Gravity/blob/main/gravity_project/gravity_app/static/gravity_app/images/Diagrama_clases.jpeg)
 ## 4. Diagrama de arquitectura MVT
+![Diagrama de arquitectura]
+(https://github.com/somendietam/Gravity/blob/main/gravity_project/gravity_app/static/gravity_app/images/Diagrama%20arquitectura.jpeg)
+
