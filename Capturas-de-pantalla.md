@@ -1,2 +1,2 @@
-Tome un pantallazo de las 3 secciones más importantes
-de la aplicación y colóquelas en esta página.
+- Generar factura de pedido:
+![image](https://github.com/user-attachments/assets/03daaec5-0665-4399-ad12-aaadf23543f5)
