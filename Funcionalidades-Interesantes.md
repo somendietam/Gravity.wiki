@@ -1,1 +1,4 @@
 - Buscar producto por nombre
+- Filtrar por precio Mayor/Menor
+- Filtrar por mayor vendidos
+- Generar factura pedido
